@@ -80,7 +80,8 @@ nlp-bert-gpt-textgan-comparison/
 ├── README.md
 ├── requirements.txt
 │
-├── notebooks/
+├── ipynb/
+│   ├── CSS182_3_Act_4_UPLOAD.ipynb
 │   └── CSS182_3_Act_4_FINAL.ipynb
 │
 ├── data/
@@ -104,6 +105,8 @@ nlp-bert-gpt-textgan-comparison/
     ├── CSS182-4_Act_4.pdf
     └── CSS182_3_Act_4_FINAL.ipynb - Colab.pdf
 ```
+
+The `CSS182_3_Act_4_UPLOAD.ipynb` notebook is included so the notebook preview renders cleanly on GitHub. The `CSS182_3_Act_4_FINAL.ipynb` notebook contains executed cell outputs, so GitHub may not preview it as reliably.
 
 ## Output Files
 
@@ -131,11 +134,12 @@ A limitation of this implementation is that the dataset is mostly Indonesian, wh
 
 ## How to Run
 
-1. Open the notebook in Google Colab.
+1. Open `ipynb/CSS182_3_Act_4_UPLOAD.ipynb` in Google Colab or Jupyter for the preview-friendly version.
 2. Use GPU runtime if available.
 3. Upload the PRDECT-ID dataset CSV or ZIP when prompted.
 4. Run all cells from top to bottom.
-5. Check the generated files in the `outputs/` folder.
+5. If you want the executed version with saved outputs, open `ipynb/CSS182_3_Act_4_FINAL.ipynb`.
+6. Check the generated files in the `outputs/` folder.
 
 ## Technologies Used
 
