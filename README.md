@@ -150,7 +150,3 @@ A limitation of this implementation is that the dataset is mostly Indonesian, wh
 - Evaluate
 - Pandas
 - NumPy
-
-## Notes
-
-The `src/` folder is not included because the full workflow is implemented inside the documented Google Colab notebook, as required by the activity instructions.
