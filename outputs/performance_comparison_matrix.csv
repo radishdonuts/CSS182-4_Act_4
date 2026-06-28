@@ -1,0 +1,4 @@
+Model Variant,Primary Metric (Precision / Recall / F1),Generative Quality Metric (BLEU / ROUGE / Perplexity),Training Time per Epoch,Key Observations / Constraints
+BERT Variant,"P=0.9299, R=0.9296, F1=0.9296, Acc=0.9296",N/A (Classification Task),84.87 sec,Best suited for classification because it uses bidirectional contextual representation.
+GPT Variant,N/A (Generative Task),"BLEU=0.0000, ROUGE-1=0.0239, ROUGE-L=0.0207, PPL=2.5288",136.42 sec,Best suited for continuation generation because it predicts text from left to right.
+Text-GAN Variant,Discriminator Accuracy=0.9818,"BLEU=0.0000, ROUGE-1=0.0850, ROUGE-L=0.0621",17.80 sec,"Useful for adversarial learning demonstration, but weaker for coherent text generation due to discrete tokens."

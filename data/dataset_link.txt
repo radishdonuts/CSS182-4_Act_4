@@ -1,0 +1,8 @@
+Dataset Name: PRDECT-ID Dataset
+Dataset Description: Indonesian product review dataset with sentiment and emotion labels.
+Source Platform: Kaggle
+Original Review Source: Tokopedia
+Main Text Column: Customer Review
+Main Label Column Used: Sentiment
+Labels Used: Positive, Negative
+Dataset Link: https://www.kaggle.com/datasets/jocelyndumlao/prdect-id-indonesian-emotion-classification
